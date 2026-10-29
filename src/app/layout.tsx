@@ -80,7 +80,7 @@ export default async function RootLayout({
                   'Chef de projet & Développeur front-end',
                 image: 'https://opierre.fr/OlivWebN%26B.png',
                 sameAs: [
-                  'https://www.linkedin.com/in/olivierpierre',
+                  'https://www.linkedin.com/in/olivier-pierre-01085319/',
                   'https://github.com/OlivPi',
                 ],
                 knowsAbout: [

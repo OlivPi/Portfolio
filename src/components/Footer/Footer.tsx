@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className={styles.container}>
       <div className="mt-2">
         <Link
-          href="https://www.linkedin.com/in/olivierpierre"
+          href="https://www.linkedin.com/in/olivier-pierre-01085319/"
           target={'_blank'}
           rel={'noopener noreferrer'}
           aria-label="LinkedIn d'Olivier Pierre"

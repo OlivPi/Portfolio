@@ -15,7 +15,7 @@ export default function ContactPage() {
       <div className="max-w-lg md:mx-auto mt-8 pt-6 border-t border-gray-200 text-center">
         <p className="text-sm font-light mb-3">Ou retrouvez-moi sur :</p>
         <Link
-          href="https://www.linkedin.com/in/olivierpierre"
+          href="https://www.linkedin.com/in/olivier-pierre-01085319/"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1 text-sm underline hover:text-secondary transition-colors"
