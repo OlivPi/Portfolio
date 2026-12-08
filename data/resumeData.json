@@ -28,12 +28,16 @@
       { "name": "Leaflet", "icon": "leaflet-icon.png" },
       { "name": "GSAP", "icon": "leaflet-icon.png" },
       { "name": "WordPress", "icon": "wordpress-icon.png" },
-      { "name": "Elementor", "icon": "elementor-icon.png" }
+      { "name": "Elementor", "icon": "elementor-icon.png" },
+      { "name": "Sage", "icon": "sage-icon.png" },
+      { "name": "Bud", "icon": "bud-icon.png" },
+      { "name": "Tailwind CSS", "icon": "tailwind-icon.png" }
     ],
     "backEnd": [
       { "name": "Node.js", "icon": "nodejs-icon.png" },
       { "name": "Docker", "icon": "docker-icon.png" },
-      { "name": "Express", "icon": "express-icon.png" }
+      { "name": "Express", "icon": "express-icon.png" },
+      { "name": "Laravel", "icon": "laravel-icon.png" }
     ],
     "databases": [
       { "name": "SQL", "icon": "sql-icon.png" },
@@ -282,10 +286,28 @@
       "type": "Développement web",
       "name": "Hotel Outa",
       "image": "hotelouta-image.png",
-      "description": "Développement d'un site WordPress avec un thème custom et bloc Gutenberg custom",
+      "description": "Refonte d'un site WordPress avec un thème custom basé sur Sage (Roots.io), incluant Laravel Blade, Bud et Tailwind CSS, et des blocs Gutenberg custom",
       "structure": "Hotel Outa",
       "link": "https://hotel-outa.com/",
-      "skills": ["WordPress","JavaScript (ES6)", "GSAP"]
+      "skills": ["WordPress","Sage","Laravel","Bud","Tailwind CSS","JavaScript (ES6)", "GSAP"]
+    },
+    {
+      "type": "Développement web",
+      "name": "Familiance",
+      "image": "familiance-image.png",
+      "description": "Développement d'un site WordPress avec Elementor",
+      "structure": "Familiance",
+      "link": "https://www.familiance.com/",
+      "skills": ["WordPress","Elementor"]
+    },
+    {
+      "type": "Développement web",
+      "name": "MNC Conseil",
+      "image": "mncconseil-image.png",
+      "description": "Développement d'un site WordPress avec Elementor",
+      "structure": "MNC Conseil",
+      "link": "https://mnc-conseil.com/",
+      "skills": ["WordPress","Elementor"]
     },
     {
       "type": "Développement web",
