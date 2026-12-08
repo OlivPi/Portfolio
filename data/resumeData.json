@@ -131,9 +131,10 @@
       "startDate": "2021-12",
       "endDate": "2024-03",
       "tasks": [
-        "Gestion des projets front-end",
-        "Coordination avec les équipes créatives",
-        "Suivi des livrables et respect des délais"
+        "Gestion des projets web",
+        "Développement de sites Wordpress customisés",
+        "Chargé de maintenance de sites",
+        "Missions d’intégration avec de nombreux builder"
       ]
     },
     {
@@ -343,7 +344,7 @@
       "description": "Festival Solidaire et Responsable.",
       "structure": "WHO'S IN",
       "link": "https://fr.ra.co/events/865230",
-      "skills": ["Conception de supports visuels", "Gestion et administration de bars"]
+      "skills": ["Conception de supports visuels", "Gestion et administration de bars", "Programmation artistique et culturelle"]
     },
     {
       "type": "Événement",
